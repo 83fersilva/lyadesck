@@ -43,3 +43,4 @@ backup/
 lyadesck-*.txt
 lyadesck-*.zip
 *.zip
+*.backup*
