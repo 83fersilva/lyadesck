@@ -146,12 +146,24 @@ button, input { font-family: inherit !important; }
     display: block !important;
     position: fixed;
     z-index: 1300;
-    inset: 0 auto 0 0;
-    width: 250px;
+    inset: 0;
+    width: 100vw;
+    min-height: 100vh;
+    background: rgba(12, 22, 36, .48);
+  }
+  .mobile-sidebar-panel {
+    width: min(250px, 86vw);
+    height: 100%;
+    min-height: 100vh;
     background: #172337;
     box-shadow: 5px 0 25px #0003;
   }
-  .mobile-sidebar .sidebar { display: flex; width: 250px; }
+  .mobile-sidebar .sidebar {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    height: 100%;
+  }
   .toolbar { padding: 0 15px !important; }
   .page-content { padding: 22px 14px; }
   .content-grid { grid-template-columns: 1fr; }
@@ -165,4 +177,10 @@ button, input { font-family: inherit !important; }
 
 @media(max-width:380px) {
   .metrics-grid { grid-template-columns: 1fr; }
+}
+
+/* Acessibilidade: foco visível na navegação */
+.nav-item:focus-visible {
+  outline: 2px solid #7598e8;
+  outline-offset: 2px;
 }

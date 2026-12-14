@@ -25,3 +25,21 @@ dist-ssr
 server/data/*.sqlite
 server/data/*.sqlite-shm
 server/data/*.sqlite-wal
+
+# Arquivos locais e artefatos de desenvolvimento
+node_modules/
+dist/
+backups/
+backup/
+*.sqlite
+*.sqlite3
+*.db
+.env
+.env.*
+!.env.example
+*.backup
+*.backup-*
+*.pre-*
+lyadesck-*.txt
+lyadesck-*.zip
+*.zip
